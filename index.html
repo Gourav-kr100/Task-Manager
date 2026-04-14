@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <nav>
+            <div class="brand">Task Manager</div>
+            <button class="add-task" id="open-task-modal">Add new Task</button>
+        </nav>
+
+        <section class="board">
+            <div class="task-column" data-column="todo">
+                <div class="heading">
+                    <div class="title">To Do</div>
+                    <div class="count">Count = 0</div>
+                </div>
+            </div>
+
+            <div class="task-column" data-column="in-progress">
+                <div class="heading">
+                    <div class="title">In Progress</div>
+                    <div class="count">Count = 0</div>
+                </div>
+            </div>
+
+            <div class="task-column" data-column="done">
+                <div class="heading">
+                    <div class="title">Done</div>
+                    <div class="count">Count = 0</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="modal-overlay hidden" id="task-modal">
+        <div class="modal">
+            <div class="modal-header">
+                <h2>Add New Task</h2>
+                <button type="button" class="close-modal" id="close-task-modal">×</button>
+            </div>
+            <form id="task-form">
+                <label>
+                    Title
+                    <input type="text" id="task-title" placeholder="Task title" required>
+                </label>
+                <label>
+                    Description
+                    <textarea id="task-description" rows="4" placeholder="Description for the task"></textarea>
+                </label>
+                <div class="modal-actions">
+                    <button type="button" class="secondary-button close-modal">Cancel</button>
+                    <button type="submit" class="primary-button">Add Task</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
